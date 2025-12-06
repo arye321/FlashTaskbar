@@ -1,0 +1,7 @@
+## Interface: 11508
+## Title: FlashTaskbar
+## Notes: Flashes the taskbar icon when you finish crafting.
+## Author: Antigravity
+## Version: 1.0.0
+
+FlashTaskbar.lua
